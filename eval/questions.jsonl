@@ -1,0 +1,6 @@
+{"question": "How long do customers have to request a refund on an annual plan?", "relevant_doc": "returns_policy.md", "contains": "30 days"}
+{"question": "Are monthly plans refundable?", "relevant_doc": "returns_policy.md", "contains": "Monthly plans are not refundable"}
+{"question": "What format does the invoice number use?", "relevant_doc": "returns_policy.md", "contains": "INV-"}
+{"question": "How long is workspace data kept after cancellation?", "relevant_doc": "returns_policy.md", "contains": "90 days"}
+{"question": "What is the support SLA on the Growth plan?", "relevant_doc": "pricing_guide.pdf", "contains": "Growth"}
+{"question": "How much does an extra seat cost?", "relevant_doc": "pricing_guide.pdf", "contains": "$12 per seat"}
